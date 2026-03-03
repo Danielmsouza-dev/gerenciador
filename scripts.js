@@ -1,5 +1,5 @@
 // URL fornecida por você + o recurso /clientes
-const API_URL = "https://crudcrud.com/api/57e3863129bf4b67b15f6208a62fa686/clientes";
+const API_URL = "https://crudcrud.com/api/57e3863129bf4b67b15f6208a62fa686";
 
 const clientForm = document.getElementById('client-form');
 const clientList = document.getElementById('client-list');
